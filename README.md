@@ -2,7 +2,7 @@
 
 I collect PDFs here and link to Lean formalizations where available. The Lean repositories document any theorems from the literature used as assumptions.
 
-I post papers on arXiv when I have done most of the proof myself and understand every detail. I post the other papers on Hexagon.
+I post papers on arXiv when I have done most of the proof myself and understand every detail. On Hexagon, I share a selection of papers I find interesting.
 
 | What I Proved | Lean Formalization | PDF | arXiv | Hexagon |
 | --- | --- | --- | --- | --- |
